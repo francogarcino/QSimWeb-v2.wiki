@@ -11,7 +11,7 @@
 
 ## Ver todos los errores
 - Un usuario escribe un programa en el simulador.
-- Mientras va escribiendo se resaltan errores de sintaxis, instrucciones incompletas o código invalido
+- Mientras el usuario va escribiendo se resaltan errores de sintaxis, instrucciones incompletas o código invalido
 - Si el programa tiene varios errores, se marcan todos los errores en simultaneo, incluyendo:
   - Una marca en la instrucción
   - Una descripción a la derecha del editor, con la descripción del error
