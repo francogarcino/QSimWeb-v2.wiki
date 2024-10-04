@@ -4,16 +4,17 @@
 
 ## Tener una sintaxis estricta
 - Un usuario escribe un programa en el simulador.
-- El editor de código destaca unicamente código que respete la sintaxis del lenguaje Q:
-  - Instrucciones, modos y hexadecimales en mayuscula.
-  - Prefijo de inmediatos y directos (`0x`) con la 'x' minuscula.
+- El editor de código destaca únicamente código que respete la sintaxis del lenguaje Q:
+  - Instrucciones, modos y hexadecimales en mayúscula.
+  - Prefijo de inmediatos y directos (`0x`) con la 'x' minúscula.
 - Si el código cumple la sintaxis, lo ejecutara
 
 ## Ver todos los errores
 - Un usuario escribe un programa en el simulador.
+- Mientras va escribiendo se resaltan errores de sintaxis, instrucciones incompletas o código invalido
 - Si el programa tiene varios errores, se marcan todos los errores en simultaneo, incluyendo:
   - Una marca en la instrucción
-  - Una descripción a la derecha del editor, con la descripcion del error
+  - Una descripción a la derecha del editor, con la descripción del error
 
 ## Tener una descripción mejorada de los errores
 - Un usuario escribe un programa en el simulador.
