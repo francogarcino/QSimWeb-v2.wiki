@@ -9,6 +9,7 @@
 ## Poseer una biblioteca
 - Un usuario quiere escribir un programa, invocando rutinas y código de una biblioteca común a todas las pestañas
 - El usuario tiene una pestaña de biblioteca, donde puede escribir las rutinas que desee.
+- La biblioteca esta siempre disponible
 
 
 # Ejecutar programa
