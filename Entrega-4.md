@@ -1,6 +1,6 @@
 # Casos de uso
 
-![image](https://github.com/user-attachments/assets/07017301-1946-4409-8f66-1c78f64df2a2)
+![image](https://github.com/user-attachments/assets/59968c3b-aa99-423f-bc5a-faac82ae13b7)
 
 # Editar programa
 ## Advertir duplicidades de definición de rutinas
